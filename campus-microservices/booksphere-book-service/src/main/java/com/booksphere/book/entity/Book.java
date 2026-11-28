@@ -17,12 +17,12 @@ public class Book {
     private String category;
     private String description;
     private String cover;
-    private boolean available;
-    private int totalCopies;
-    private int availableCopies;
+    private boolean available = true;
+    private Integer totalCopies = 1;
+    private Integer availableCopies = 1;
     private String isbn;
-    private int publishedYear;
-    private double rating;
+    private Integer publishedYear = 2024;
+    private Double rating = 0.0;
 
     public Book() {
     }
@@ -83,20 +83,20 @@ public class Book {
         this.available = available;
     }
 
-    public int getTotalCopies() {
+    public Integer getTotalCopies() {
         return totalCopies;
     }
 
-    public void setTotalCopies(int totalCopies) {
-        this.totalCopies = totalCopies;
+    public void setTotalCopies(Integer totalCopies) {
+        this.totalCopies = totalCopies != null ? totalCopies : 1;
     }
 
-    public int getAvailableCopies() {
+    public Integer getAvailableCopies() {
         return availableCopies;
     }
 
-    public void setAvailableCopies(int availableCopies) {
-        this.availableCopies = availableCopies;
+    public void setAvailableCopies(Integer availableCopies) {
+        this.availableCopies = availableCopies != null ? availableCopies : 0;
     }
 
     public String getIsbn() {
@@ -107,19 +107,19 @@ public class Book {
         this.isbn = isbn;
     }
 
-    public int getPublishedYear() {
+    public Integer getPublishedYear() {
         return publishedYear;
     }
 
-    public void setPublishedYear(int publishedYear) {
-        this.publishedYear = publishedYear;
+    public void setPublishedYear(Integer publishedYear) {
+        this.publishedYear = publishedYear != null ? publishedYear : 2024;
     }
 
-    public double getRating() {
+    public Double getRating() {
         return rating;
     }
 
-    public void setRating(double rating) {
-        this.rating = rating;
+    public void setRating(Double rating) {
+        this.rating = rating != null ? rating : 0.0;
     }
 }
