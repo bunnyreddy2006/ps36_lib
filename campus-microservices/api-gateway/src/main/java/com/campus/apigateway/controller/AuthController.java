@@ -23,11 +23,15 @@ public class AuthController {
     public AuthController(JwtUtil jwtUtil) {
         this.jwtUtil = jwtUtil;
         // Seed simple users
-        userPasswords.put("admin", "admin123");
-        userRoles.put("admin", "ADMIN");
+        userPasswords.put("neeraj", "vasa123");
+        userRoles.put("neeraj", "ADMIN");
 
-        userPasswords.put("user", "user123");
-        userRoles.put("user", "USER");
+        userPasswords.put("shanth", "shanth123");
+        userRoles.put("shanth", "USER");
+
+        // Backward compatibility
+        userPasswords.put("admin", "vasa123");
+        userRoles.put("admin", "ADMIN");
     }
 
     @PostMapping("/login")

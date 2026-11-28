@@ -66,21 +66,21 @@ export const AuthProvider = ({ children }) => {
 
     // Fallback sync logic
     let matchedUser;
-    if (forceRole === 'ADMIN' || username.toLowerCase().includes('admin')) {
+    if (forceRole === 'ADMIN' || username.toLowerCase() === 'neeraj' || username.toLowerCase().includes('admin')) {
       matchedUser = {
-        id: 'admin',
-        name: 'Admin User',
-        username: 'admin',
+        id: 'neeraj',
+        name: 'Neeraj (Admin)',
+        username: 'neeraj',
         role: 'ADMIN',
-        email: 'admin@campus.edu'
+        email: 'vasaneerajkumarreddy@gmail.com'
       };
     } else {
       matchedUser = {
-        id: username || 'user',
-        name: username || 'Standard User',
-        username: username || 'user',
+        id: username || 'shanth',
+        name: username === 'shanth' ? 'Shanth' : (username || 'Standard User'),
+        username: username || 'shanth',
         role: 'USER',
-        email: `${username || 'user'}@campus.edu`
+        email: `${username || 'shanth'}@campus.edu`
       };
     }
 
@@ -99,9 +99,9 @@ export const AuthProvider = ({ children }) => {
       duration: 1400,
       onComplete: () => {
         if (role === 'ADMIN') {
-          login('admin', 'password', 'ADMIN');
+          login('neeraj', 'vasa123', 'ADMIN');
         } else {
-          login('alexm', 'password', 'USER');
+          login('shanth', 'shanth123', 'USER');
         }
         if (onDone) onDone();
       }

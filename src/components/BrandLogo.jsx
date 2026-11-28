@@ -246,9 +246,12 @@ const BrandLogo = ({
             <span style={{
               background: isAdmin 
                 ? 'linear-gradient(135deg, #FBBF24 0%, #F59E0B 100%)'
+                : isLight
+                ? '#38BDF8'
                 : 'linear-gradient(135deg, #0088FF 0%, #2563EB 100%)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent'
+              WebkitBackgroundClip: isLight ? 'unset' : 'text',
+              WebkitTextFillColor: isLight ? '#38BDF8' : 'transparent',
+              color: isLight ? '#38BDF8' : '#2563EB'
             }}>
               Sphere
             </span>

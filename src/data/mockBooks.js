@@ -254,9 +254,9 @@ export const INITIAL_FINES = [
 export const INITIAL_USERS = [
   {
     id: "u1",
-    name: "Alex Mercer",
-    email: "alex.mercer@booksphere.org",
-    username: "alexm",
+    name: "Shanth",
+    email: "shanth@campus.edu",
+    username: "shanth",
     role: "USER",
     membershipDate: "2024-03-15",
     activeBorrows: 2,
@@ -278,7 +278,7 @@ export const INITIAL_USERS = [
     id: "u3",
     name: "Neeraj",
     email: "vasaneerajkumarreddy@gmail.com",
-    username: "admin",
+    username: "neeraj",
     role: "ADMIN",
     membershipDate: "2023-01-10",
     activeBorrows: 0,

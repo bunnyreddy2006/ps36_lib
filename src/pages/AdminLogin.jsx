@@ -5,7 +5,7 @@ import { useAuth } from '../context/AuthContext';
 import BrandLogo from '../components/BrandLogo';
 
 const AdminLogin = () => {
-  const [username, setUsername] = useState('admin');
+  const [username, setUsername] = useState('neeraj');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
 
